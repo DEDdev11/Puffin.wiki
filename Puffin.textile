@@ -1,0 +1,5 @@
+<h1>PUFFIN</h1>
+puffin is the basis software you will be able to build your software of built to just about do enough for the normal person
+
+<h3>Puffin PRE-alpha</h3>
+puffin PRE-alpha is the first puffin version that is right now the only version to be able to use for forking your own version.
